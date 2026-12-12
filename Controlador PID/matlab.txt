@@ -5,9 +5,9 @@ s = tf('s');
 G = (wn^2) / (s^2 + 2*zeta*wn*s + wn^2);
 
 % Controlador PID
-Kp = 0.5378;
-Ki = 69.1244;
-Kd = 0.00498001;
+Kp = 1.075;
+Ki = 138.25;
+Kd = 0.00996;
 Tf = 0.001;
 C = pid(Kp, Ki, Kd, Tf);
 
